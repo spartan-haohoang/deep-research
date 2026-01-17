@@ -31,5 +31,5 @@ def create_writer_agent(client: OpenAI) -> Agent:
         name="WriterAgent",
         instructions=INSTRUCTIONS,
         model="gpt-4o-mini",
-        response_format=ReportData,
+        output_type=ReportData,
     )

@@ -2,11 +2,16 @@
 
 import asyncio
 import os
+import sys
+from pathlib import Path
 
 import streamlit as st
 from dotenv import load_dotenv
 
-from .research_manager import ResearchManager
+# Add src to path for imports
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+from deep_research.research_manager import ResearchManager
 
 # Load environment variables
 load_dotenv(override=True)

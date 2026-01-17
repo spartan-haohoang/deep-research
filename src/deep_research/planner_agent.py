@@ -32,5 +32,5 @@ def create_planner_agent(client: OpenAI) -> Agent:
         name="PlannerAgent",
         instructions=INSTRUCTIONS,
         model="gpt-4o-mini",
-        response_format=WebSearchPlan,
+        output_type=WebSearchPlan,
     )
